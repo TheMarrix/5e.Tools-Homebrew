@@ -22,7 +22,7 @@
 		"edition": "classic",
 		"status": "ready",
 		"dateAdded": 1777288513,
-		"dateLastModified": 1794575046
+		"dateLastModified": 1796644263
 	},
 	"class": [
 		{
@@ -201,7 +201,6 @@
 				"Nathair's Mischief|FTD",
 				"Nystul's Magic Aura",
 				"Phantasmal Force",
-				"Pinky Swear|DnDBeyondDrops",
 				"Rope Trick",
 				"Suggestion",
 				"Web",
@@ -493,7 +492,7 @@
 					"gainSubclassFeature": true
 				},
 				{
-					"classFeature": "Magic Conduit|Puppeteer|ARCH_MHB|11",
+					"classFeature": "Magical Conduit|Puppeteer|ARCH_MHB|11",
 					"gainSubclassFeature": true
 				},
 				"Ability Score Improvement|Puppeteer|ARCH_MHB|12",
@@ -554,8 +553,8 @@
 					"type": "entries",
 					"name": "Occult Dice",
 					"entries": [
-						"You gain a pool of Occult Dice, which are d8s, equal to your puppeteer level. Occult Dice are used to restore hit points to your puppets and fuel certain class features. Whenever a feature requires you to expend Occult Dice, remove the specified number of dice from your pool in order to use that feature. Your pool regains all expended dice when you finish a long rest.",
-						"{@i {@b Repair Puppet.}} Your puppets do not have Hit Dice. Instead, when you cast {@spell Mending} on a puppet, you can expend one Occult Die and it regains hit points equal to the maximum possible value of your Occult Die.",
+						"You gain a pool of Occult Dice, which are d8s, equal to your Puppeteer level. You must expend or sacrifice Occult Dice to use certain class features. When a feature requires you to expend Occult Dice, roll them and use the results as directed by the feature. If a feature requires you to sacrifice Occult Dice, remove them from your pool without rolling them. Your pool regains all spent Occult Dice when you finish a long rest.",
+						"{@i {@b Repair Puppet.}} Your puppets do not have Hit Dice. Instead, when you cast {@spell Mending} on a puppet, you can sacrifice one Occult Die to restore hit points to it equal to the maximum possible value of your Occult Die.",
 						"Beginning at 2nd level, you can also expend a spell slot to immediately regain a number of Occult Dice equal to twice the level of the spell slot expended (no action required)."
 					]
 				},
@@ -651,7 +650,7 @@
 			"classSource": "ARCH_MHB",
 			"level": 2,
 			"entries": [
-				"At 2nd level, you learn to quickly repair your puppets in battle. As an action while holding your {@classFeature Marionette Tools|Puppeteer|ARCH_MHB|1}, you can expend and roll a number of Occult Dice up to your proficiency bonus, to restore hit points to a puppet you touch. The puppet regains hit points equal to the total rolled."
+				"At 2nd level, you can quickly repair your puppets in battle. As an action while holding your {@classFeature Marionette Tools|Puppeteer|ARCH_MHB|1}, you can expend a number of Occult Dice up to your proficiency bonus to restore hit points to a puppet you touch. The puppet regains hit points equal to the total rolled."
 			]
 		},
 		{
@@ -736,14 +735,14 @@
 			]
 		},
 		{
-			"name": "Magic Conduit",
+			"name": "Magical Conduit",
 			"source": "ARCH_MHB",
 			"className": "Puppeteer",
 			"classSource": "ARCH_MHB",
 			"level": 11,
 			"entries": [
-				"Starting at 11th level, your puppets become conduits for even greater magical power. When you use your action to cast a spell that originates from a puppet using your {@classFeature Puppet Show|Puppeteer|ARCH_MHB|3|ARCH_MHB|Puppet Show} feature, that puppet can take an action either before or after the spell is cast. In addition, Puppet Spells no longer require your {@status concentration||Concentration}.",
-				"Furthermore each of your puppets can now attune to one magic item present during the {@classFeature Binding Ritual|Puppeteer|ARCH_MHB|1|ARCH_MHB|Binding Ritual}. The item’s magical properties are transferred to the puppet and remain there until it looses its persona, at which point the item regains them and the attunement ends. The following rules apply for attuning magic items:",
+				"Starting at 11th level, your puppets become conduits for greater magical power. After you use {@classFeature Occult Stitch|Puppeteer|ARCH_MHB|2|ARCH_MHB|Occult Stitch} or use your action to cast a spell through a puppet using {@classFeature Puppet Show|Puppeteer|ARCH_MHB|3|ARCH_MHB|Puppet Show}, the targeted puppet can also take an action. In addition, Puppet Spells no longer require your {@status concentration||Concentration}. Each Puppet Spell lasts for its specified duration but ends early if the puppet casts that spell again.",
+				"Furthermore each of your puppets can now attune to one magic item present during the {@classFeature Binding Ritual|Puppeteer|ARCH_MHB|1|ARCH_MHB|Binding Ritual}. The item’s magical properties are transferred to the puppet and remain there until it loses its persona, at which point the item regains them and the attunement ends. The following rules apply for attuning magic items:",
 				{
 					"type": "list",
 					"items": [
@@ -772,7 +771,7 @@
 			"classSource": "ARCH_MHB",
 			"level": 14,
 			"entries": [
-				"At 14th level, your puppets become more adept at channeling magical power, you gain the following benefits:",
+				"At 14th level, your puppets become more adept at channeling magic, you gain the following benefits:",
 				{
 					"type": "list",
 					"items": [
@@ -837,14 +836,14 @@
 	],
 	"subclass": [
 		{
-			"name": "Jester persona",
+			"name": "Jester Persona",
 			"shortName": "Jester",
 			"source": "ARCH_MHB",
 			"className": "Puppeteer",
 			"classSource": "ARCH_MHB",
 			"edition": "classic",
 			"subclassFeatures": [
-				"Jester persona|Puppeteer|ARCH_MHB|Jester|ARCH_MHB|1",
+				"Jester Persona|Puppeteer|ARCH_MHB|Jester|ARCH_MHB|1",
 				"Improved Jester|Puppeteer|ARCH_MHB|Jester|ARCH_MHB|6",
 				"Improved Jester|Puppeteer|ARCH_MHB|Jester|ARCH_MHB|10",
 				"Item Restrictions|Puppeteer|ARCH_MHB|Jester|ARCH_MHB|11",
@@ -853,14 +852,14 @@
 			"hasFluffImages": true
 		},
 		{
-			"name": "Magician persona",
+			"name": "Magician Persona",
 			"shortName": "Magician",
 			"source": "ARCH_MHB",
 			"className": "Puppeteer",
 			"classSource": "ARCH_MHB",
 			"edition": "classic",
 			"subclassFeatures": [
-				"Magician persona|Puppeteer|ARCH_MHB|Magician|ARCH_MHB|1",
+				"Magician Persona|Puppeteer|ARCH_MHB|Magician|ARCH_MHB|1",
 				"Circle Chant|Puppeteer|ARCH_MHB|Magician|ARCH_MHB|6",
 				"Empower Spell|Puppeteer|ARCH_MHB|Magician|ARCH_MHB|6",
 				"Improved Magician|Puppeteer|ARCH_MHB|Magician|ARCH_MHB|10",
@@ -895,17 +894,19 @@
 			"edition": "classic",
 			"subclassFeatures": [
 				"Knight Persona|Puppeteer|ARCH_MHB|Knight|ARCH_MHB|1",
+				"Disrupt|Puppeteer|ARCH_MHB|Knight|ARCH_MHB|6",
 				"Inspire Courage|Puppeteer|ARCH_MHB|Knight|ARCH_MHB|6",
-				"Improved Knight|Puppeteer|ARCH_MHB|Knight|ARCH_MHB|10",
+				"Bulwark|Puppeteer|ARCH_MHB|Knight|ARCH_MHB|10",
+				"Reflect Spell|Puppeteer|ARCH_MHB|Knight|ARCH_MHB|10",
 				"Item Restrictions|Puppeteer|ARCH_MHB|Knight|ARCH_MHB|11",
-				"Improved Knight|Puppeteer|ARCH_MHB|Knight|ARCH_MHB|15"
+				"Spellbound Aura|Puppeteer|ARCH_MHB|Knight|ARCH_MHB|15"
 			],
 			"hasFluffImages": true
 		}
 	],
 	"subclassFeature": [
 		{
-			"name": "Jester persona",
+			"name": "Jester Persona",
 			"source": "ARCH_MHB",
 			"className": "Puppeteer",
 			"classSource": "ARCH_MHB",
@@ -977,7 +978,7 @@
 			]
 		},
 		{
-			"name": "Magician persona",
+			"name": "Magician Persona",
 			"source": "ARCH_MHB",
 			"className": "Puppeteer",
 			"classSource": "ARCH_MHB",
@@ -1090,7 +1091,7 @@
 			"level": 6,
 			"header": 2,
 			"entries": [
-				"When a creature within 30 feet of the shinobi puppet takes damage from another creature and is {@status Bloodied|XPHB|bloodied} after taking that damage but not killed outright, you can use your reaction and expend a number of Occult Dice up to your proficiency bonus to teleport the shinobi puppet to an unoccupied space within 5 feet of that creature, where it attempts to assassinate it. Roll the expended Occult Dice and add them together. If the total equals or exceeds the creature's remaining hit points, it is killed and you regain the expended Occult Dice. On failure, the creature takes no damage and you only regain half the expended Occult Dice (rounded down). If the shinobi puppet is {@quickref hiding|phb|2|0|hidden} from the target, the range increases to 60 feet and you can add your Intelligence modifier to the total."
+				"When a creature within 30 feet of the shinobi puppet takes damage from another creature and is {@status Bloodied|XPHB|bloodied} after taking that damage but not killed outright, you can use your reaction to have the shinobi puppet attempt to assassinate it. Expend a number of Occult Dice up to your proficiency bonus to teleport the shinobi puppet to an unoccupied space within 5 feet of the target. If the total rolled equals or exceeds the target's remaining hit points, it is killed and you regain the expended Occult Dice. While the shinobi puppet is {@quickref hiding|phb|2|0|hidden} from the target, the range increases to 60 feet and you can add your Intelligence modifier to the total."
 			]
 		},
 		{
@@ -1166,6 +1167,19 @@
 			]
 		},
 		{
+			"name": "Disrupt",
+			"source": "ARCH_MHB",
+			"className": "Puppeteer",
+			"classSource": "ARCH_MHB",
+			"subclassShortName": "Knight",
+			"subclassSource": "ARCH_MHB",
+			"level": 6,
+			"header": 2,
+			"entries": [
+				"The knight puppet bashes the attacker with its shield. The attacker has disadvantage on the next ability check or saving throw it makes until the end of its next turn."
+			]
+		},
+		{
 			"name": "Inspire Courage",
 			"source": "ARCH_MHB",
 			"className": "Puppeteer",
@@ -1179,7 +1193,7 @@
 			]
 		},
 		{
-			"name": "Improved Knight",
+			"name": "Reflect Spell",
 			"source": "ARCH_MHB",
 			"className": "Puppeteer",
 			"classSource": "ARCH_MHB",
@@ -1188,7 +1202,20 @@
 			"level": 10,
 			"header": 2,
 			"entries": [
-				"WIP"
+				"The knight puppet attempts to reflect the spell back at the attacker by making a spell attack roll against it. On a hit, the attacker takes the spell's damage and suffers any other effects of the spell until the end of its next turn."
+			]
+		},
+		{
+			"name": "Bulwark",
+			"source": "ARCH_MHB",
+			"className": "Puppeteer",
+			"classSource": "ARCH_MHB",
+			"subclassShortName": "Knight",
+			"subclassSource": "ARCH_MHB",
+			"level": 10,
+			"header": 2,
+			"entries": [
+				"The knight puppet braces itself. It gains temporary hit points equal to your Intelligence modifier (minimum of 1)."
 			]
 		},
 		{
@@ -1205,7 +1232,7 @@
 			]
 		},
 		{
-			"name": "Improved Knight",
+			"name": "Spellbound Aura",
 			"source": "ARCH_MHB",
 			"className": "Puppeteer",
 			"classSource": "ARCH_MHB",
@@ -1214,7 +1241,7 @@
 			"level": 15,
 			"header": 2,
 			"entries": [
-				"WIP"
+				"The knight puppet gains a new way to cast its Puppet Spells. Whenever it casts a Puppet Spell with a casting time of 1 action, you can sacrifice four Occult Dice to turn the spell into an aura. The spell affects all friendly creatures within 10 feet of the knight puppet. The knight puppet can only have one aura active at a time. If you turn another spell into an aura, the previous spell ends."
 			]
 		}
 	],
@@ -1236,7 +1263,7 @@
 				}
 			],
 			"hp": {
-				"special": "4 + four times your puppeteer level,"
+				"special": "3 + your Intelligence modifier + three times your puppeteer level,"
 			},
 			"speed": {
 				"walk": 30
@@ -1335,6 +1362,21 @@
 					"entries": [
 						"The puppet targets one creature within 60 feet of it that is {@condition frightened}. The target must use its reaction to either move up to its speed in a direction of your choice or make one melee attack against a creature of your choice within 5 feet of it. The target ignores the effects of the {@condition frightened} condition for the duration of this action."
 					]
+				},
+				{
+					"name": "Control Fear",
+					"entries": [
+						"The jester puppet targets one creature within 60 feet of it that is {@condition frightened} to immediately do one of the following. The target ignores the effects of the {@condition frightened} condition for the duration of this action.",
+						{
+							"type": "list",
+							"items": [
+								"The target uses its reaction to move up to its speed in a direction of your choice.",
+								"The target uses its reaction to make a melee weapon attack against one creature or object of your choice within its reach.",
+								"The target drops one item its holding.",
+								"The target drops {@condition prone}."
+							]
+						}
+					]
 				}
 			],
 			"reaction": [
@@ -1372,7 +1414,7 @@
 				}
 			],
 			"hp": {
-				"special": "3 + three times your puppeteer level,"
+				"special": "3 + your Intelligence modifier + three times your puppeteer level,"
 			},
 			"speed": {
 				"walk": 30
@@ -1516,7 +1558,7 @@
 				}
 			],
 			"hp": {
-				"special": "4 + four times your puppeteer level,"
+				"special": "3 + four times your puppeteer level,"
 			},
 			"speed": {
 				"walk": 30
@@ -1562,25 +1604,31 @@
 			],
 			"trait": [
 				{
-					"name": "\uFFF0Sneak Attack (1/Round)",
+					"name": "\uFFF0Silent Incantation",
 					"entries": [
-						"The puppet deals an extra {@damage 1d6} damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an enemy of the target that isn't {@condition incapacitated} and the puppet doesn't have disadvantage on the attack roll. The extra damage increases when you reach certain levels in this class: {@damage 2d6} at 7th level, {@damage 3d6} at 11th level, and {@damage 4d6} at 15th level."
+						"The shinobi puppet can cast its Puppet Spells without verbal components."
 					]
 				},
 				{
-					"name": "\uFFF1Cull the Weak",
+					"name": "\uFFF1Sneak Attack (1/Round)",
+					"entries": [
+						"The shinobi puppet deals an extra {@damage 1d6} damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an enemy of the target that isn't {@condition incapacitated} and the shinobi puppet doesn't have disadvantage on the attack roll. The extra damage increases when you reach certain levels in this class: {@damage 2d6} at 7th level, {@damage 3d6} at 11th level, and {@damage 4d6} at 15th level."
+					]
+				},
+				{
+					"name": "\uFFF2Cull the Weak",
 					"entries": [
 						"{@i (6th-level Puppeteer feature)}<br>The shinobi puppet can now use Substitution twice per day. When the shinobi puppet successfully kills a creature using Assassinate, it regains one expended use of Substitution."
 					]
 				},
 				{
-					"name": "\uFFF2Greater Substitution",
+					"name": "\uFFF3Greater Substitution",
 					"entries": [
 						"{@i (10th-level Puppeteer feature)}<br>The range of Substitution increases to 60 feet. When the shinobi puppet uses Substitution, it can now swap places with a Medium or smaller creature within range instead of teleporting to an unoccupied space. The chosen creature must succeed on a Constitution saving throw against your spell save DC or be swapped with the shinobi puppet, becoming the target of the triggering attack. On a successful save, the swap fails, and the shinobi puppet teleports to an unoccupied space as normal."
 					]
 				},
 				{
-					"name": "\uFFF3Evasion",
+					"name": "\uFFF4Evasion",
 					"entries": [
 						"{@i (15th-level Puppeteer feature)}<br>When the shinobi puppet is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw, and only half damage if it fails."
 					]
@@ -1604,13 +1652,13 @@
 				{
 					"name": "Activate Substitution",
 					"entries": [
-						"The shinobi puppet uses Substitution to teleport up to 30 feet to an unoccupied space you can see."
+						"The shinobi puppet can take the Substitution reaction as a bonus action to teleport."
 					]
 				},
 				{
 					"name": "Nimble Shadow",
 					"entries": [
-						"The shinobi puppet can take the Hide action as a bonus action on each of your turns."
+						"The shinobi puppet can take the Hide action as a bonus action."
 					]
 				}
 			],
@@ -1624,7 +1672,7 @@
 				{
 					"name": "Assassinate",
 					"entries": [
-						"{@i (6th-level Puppeteer feature)}<br>When a creature within 30 feet of the shinobi puppet takes damage from another creature and is {@status Bloodied|XPHB|bloodied} after taking that damage but not killed outright, you can use your reaction and expend a number of Occult Dice up to your proficiency bonus to teleport the shinobi puppet to an unoccupied space within 5 feet of that creature, where it attempts to assassinate it. Roll the expended Occult Dice and add them together. If the total equals or exceeds the creature's remaining hit points, it is killed and you regain the expended Occult Dice. On failure, the creature takes no damage and you only regain half the expended Occult Dice (rounded down). If the shinobi puppet is {@quickref hiding|phb|2|0|hidden} from the target, the range increases to 60 feet and you can add your Intelligence modifier to the total."
+						"{@i (6th-level Puppeteer feature)}<br>When a creature within 30 feet of the shinobi puppet takes damage from another creature and is {@status Bloodied|XPHB|bloodied} after taking that damage but not killed outright, you can use your reaction to have the shinobi puppet attempt to assassinate it. Expend a number of Occult Dice up to your proficiency bonus to teleport the shinobi puppet to an unoccupied space within 5 feet of the target. If the total rolled equals or exceeds the target's remaining hit points, it is killed and you regain the expended Occult Dice. While the shinobi puppet is {@quickref hiding|phb|2|0|hidden} from the target, the range increases to 60 feet and you can add your Intelligence modifier to the total."
 					]
 				}
 			],
@@ -1703,21 +1751,9 @@
 					]
 				},
 				{
-					"name": "\uFFF1Retaliate",
+					"name": "\uFFF4Spellbound Aura",
 					"entries": [
-						"When a weapon attack against a creature protected by the Deflect Attacks reaction misses, the puppet can make a Longsword attack against the attacker as part of the same reaction, adding the Deflect Attacks penalty to the damage roll. This attack can only be made once per use of the Deflect Attacks reaction."
-					]
-				},
-				{
-					"name": "\uFFF2Reflect Magic",
-					"entries": [
-						"{@i (10th-level Puppeteer feature)}<br>Deflect Attacks now also works against spell attacks. When a spell attack against a protected creature misses, the knight puppet can attempt to reflect the spell back at the attacker as part of the same reaction. Use the same attack roll against the attacker, adding the Deflect Attacks penalty to the attack roll instead. On a hit, the attacker takes the spell's damage and suffers any other effects of the spell."
-					]
-				},
-				{
-					"name": "\uFFF3FEATURE",
-					"entries": [
-						"{@i (15th-level Puppeteer feature)}<br>WIP"
+						"{@i (15th-level Puppeteer feature)}<br>The knight puppet gains a new way to cast its Puppet Spells. Whenever it casts a Puppet Spell with a casting time of 1 action, you can sacrifice four Occult Dice to turn the spell into an aura. The spell affects all friendly creatures within 10 feet of the knight puppet. The knight puppet can only have one aura active at a time. If you turn another spell into an aura, the previous spell ends."
 					]
 				}
 			],
@@ -1745,15 +1781,33 @@
 				{
 					"name": "Bulwark",
 					"entries": [
-						"{@i (10th-level Puppeteer feature)}<br>The knight puppet braces itself, gaining temporary hit points equal to your Intelligence modifier (minimum of 1)."
+						"{@i (10th-level Puppeteer feature)}<br>The knight puppet braces itself. It gains temporary hit points equal to your Intelligence modifier (minimum of 1)."
 					]
 				}
 			],
 			"reaction": [
 				{
-					"name": "Deflect Attacks",
+					"name": "\uFFF0Deflect Attacks",
 					"entries": [
-						"When a creature within 5 feet of the knight puppet is hit by a weapon attack, you can use your reaction to have it attempt to deflect the attack. Roll a {@dice d4} and subtract the result from the attack roll, potentially turning the hit into a miss. Until the end of the current turn, all other weapon attack rolls made against creatures of your choice within 5 feet of the knight puppet take the same penalty.<br>The Deflect die changes when you reach certain levels in this class. The die becomes a {@dice d6} at 6th level and a {@dice d8} at 10th level."
+						"When a creature within 5 feet of the knight puppet is hit by a attack, you can use your reaction to force the attacker to reroll the attack roll. Until the start of your next turn, attack rolls made against that creature have disadvantage, provided the puppet remains within 5 feet of it. When an attack against the protected creature misses, the knight puppet can use one Chain Reaction against the attacker as part of the same reaction. The knight puppet can use only one Chain Reaction per use of Deflect Attacks."
+					]
+				},
+				{
+					"name": "\uFFF1Chain Reaction: Retaliate",
+					"entries": [
+						"The knight puppet makes a Longsword attack against the attacker."
+					]
+				},
+				{
+					"name": "\uFFF2Chain Reaction: Disrupt",
+					"entries": [
+						"{@i (6th-level Puppeteer feature)}<br>The knight puppet bashes the attacker with its shield. The attacker has disadvantage on the next ability check or saving throw it makes until the end of its next turn."
+					]
+				},
+				{
+					"name": "\uFFF3Chain Reaction: Reflect Spell",
+					"entries": [
+						"{@i (10th-level Puppeteer feature)}<br>The knight puppet attempts to reflect the spell back at the attacker by making a spell attack roll against it. On a hit, the attacker takes the spell's damage and suffers any other effects of the spell until the end of its next turn."
 					]
 				}
 			],
