@@ -22,7 +22,7 @@
 		"edition": "classic",
 		"status": "ready",
 		"dateAdded": 1777288513,
-		"dateLastModified": 1796644263
+		"dateLastModified": 1796644541
 	},
 	"class": [
 		{
@@ -741,7 +741,7 @@
 			"classSource": "ARCH_MHB",
 			"level": 11,
 			"entries": [
-				"Starting at 11th level, your puppets become conduits for greater magical power. After you use {@classFeature Occult Stitch|Puppeteer|ARCH_MHB|2|ARCH_MHB|Occult Stitch} or use your action to cast a spell through a puppet using {@classFeature Puppet Show|Puppeteer|ARCH_MHB|3|ARCH_MHB|Puppet Show}, the targeted puppet can also take an action. In addition, Puppet Spells no longer require your {@status concentration||Concentration}. Each Puppet Spell lasts for its specified duration but ends early if the puppet casts that spell again.",
+				"Starting at 11th level, your puppets become conduits for greater magical power. After you use {@classFeature Occult Stitch|Puppeteer|ARCH_MHB|2|ARCH_MHB|Occult Stitch} or use your action to originate a spell from a puppet using {@classFeature Puppet Show|Puppeteer|ARCH_MHB|3|ARCH_MHB|Puppet Show}, the targeted puppet can also take an action. In addition, Puppet Spells no longer require your {@status concentration||Concentration}. Each Puppet Spell lasts for its specified duration but ends early if the puppet casts that spell again.",
 				"Furthermore each of your puppets can now attune to one magic item present during the {@classFeature Binding Ritual|Puppeteer|ARCH_MHB|1|ARCH_MHB|Binding Ritual}. The item’s magical properties are transferred to the puppet and remain there until it loses its persona, at which point the item regains them and the attunement ends. The following rules apply for attuning magic items:",
 				{
 					"type": "list",
